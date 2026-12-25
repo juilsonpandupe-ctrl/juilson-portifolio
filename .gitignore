@@ -1,0 +1,9 @@
+# Versões antigas, só neste computador
+copia-antiga/
+portfolio-profissiona*.html
+assets/cv-juilson-fonseca-pandupe.pdf
+
+.idea/
+.vercel/
+.env*
+node_modules/

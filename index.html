@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Juilson Fonseca Pandupe, desenvolvedor web júnior em Lisboa</title>
+  <meta name="description" content="Portfólio de Juilson Fonseca Pandupe, desenvolvedor web júnior e finalista de Gestão de Sistemas e Computação. Aplicações de gestão, um marketplace e sites para pequenos negócios.">
+  <link rel="canonical" href="https://juilson-portifolio.vercel.app/">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#10172b" media="(prefers-color-scheme: dark)">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:url" content="https://juilson-portifolio.vercel.app/">
+  <meta property="og:title" content="Juilson Fonseca Pandupe, desenvolvedor web júnior">
+  <meta property="og:description" content="Aplicações web que põem em ordem o trabalho de pequenos negócios.">
+  <meta property="og:image" content="https://juilson-portifolio.vercel.app/assets/partilha.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/familjen.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Juilson Fonseca Pandupe","jobTitle":"Desenvolvedor web júnior","url":"https://juilson-portifolio.vercel.app/","sameAs":["https://github.com/juilsonpandupe-ctrl"],"address":{"@type":"PostalAddress","addressLocality":"Queluz","addressCountry":"PT"}}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
+
+  <header class="top">
+    <div class="wrap top-in">
+      <a class="brand" href="#conteudo">Juilson Pandupe</a>
+      <nav aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="hero wrap">
+      <div class="hero-text">
+        <h1>Juilson Fonseca Pandupe</h1>
+        <p class="claim">Faço aplicações web que põem em ordem o trabalho de pequenos negócios.</p>
+        <p class="intro">
+          Sou desenvolvedor web júnior e finalista de Gestão de Sistemas e Computação na Universidade Atlântica.
+          Procuro estágio ou função júnior em desenvolvimento web, suporte aplicacional ou sistemas, na zona de Lisboa.
+        </p>
+        <div class="actions">
+          <a class="btn main" href="#projetos">Ver projetos</a>
+          <a class="btn" href="assets/CV-Juilson-Pandupe.pdf" download>Descarregar CV</a>
+          <a class="btn" href="mailto:fonsecapandupejuilson@gmail.com?subject=Oportunidade%20profissional">Enviar email</a>
+        </div>
+      </div>
+      <img class="photo" src="assets/juilson.webp" width="900" height="1125" fetchpriority="high" alt="Retrato de Juilson Fonseca Pandupe, de fato azul-escuro, sobre fundo claro">
+    </section>
+
+    <section id="projetos" class="wrap">
+      <div class="head">
+        <h2>Aplicações</h2>
+        <p>Quatro aplicações publicadas, com contas de utilizador e base de dados. Os valores que aparecem nos ecrãs de gestão são fictícios.</p>
+      </div>
+
+      <article class="app loja">
+        <div class="stage">
+          <img class="desk" src="assets/loja.webp" width="1280" height="800" alt="Página inicial do marketplace PANDUPE no computador, com pesquisa e categorias" loading="lazy">
+          <img class="phone" src="assets/loja-m.webp" width="520" height="1040" alt="O mesmo marketplace no telemóvel" loading="lazy">
+        </div>
+        <div class="copy">
+          <div>
+            <h3>PANDUPE, marketplace da Guiné-Bissau</h3>
+            <p>Quem vende abre a sua loja e publica anúncios. Quem compra pesquisa por região, encomenda e fala com o vendedor por mensagem ou WhatsApp.</p>
+            <a class="visit" href="https://pandupe-guine-bissau.vercel.app/" target="_blank" rel="noopener">Abrir o marketplace</a>
+          </div>
+          <dl>
+            <div><dt>O que resolvi</dt><dd>As regras ficam na base de dados: cada vendedor só altera os seus anúncios e o número de WhatsApp só aparece a quem entrou na conta.</dd></div>
+            <div><dt>Como testo</dt><dd>Testes automáticos dessas regras contra uma base PostgreSQL descartável.</dd></div>
+            <div><dt>Tecnologias</dt><dd>JavaScript, Supabase, PostgreSQL, Vercel</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="app ponto">
+        <div class="stage">
+          <img class="desk" src="assets/ponto.webp" width="1280" height="800" alt="Folha de Ponto no computador: calendário do mês, horas trabalhadas e salário líquido estimado" loading="lazy">
+          <img class="phone" src="assets/ponto-m.webp" width="520" height="1040" alt="Folha de Ponto no telemóvel, com o valor líquido até ao momento" loading="lazy">
+        </div>
+        <div class="copy">
+          <div>
+            <h3>Folha de Ponto e Salário</h3>
+            <p>Marca-se o dia de trabalho no telemóvel e vê-se logo quanto se vai receber: bruto, descontos, subsídio de alimentação e horas extra. No fim do mês sai um PDF.</p>
+            <a class="visit" href="https://app-juilson-folha-ponto.netlify.app/" target="_blank" rel="noopener">Abrir a Folha de Ponto</a>
+          </div>
+          <dl>
+            <div><dt>O que resolvi</dt><dd>Funciona sem internet: guarda no aparelho e sincroniza quando há rede. Usa as tabelas de IRS de 2026.</dd></div>
+            <div><dt>Como testo</dt><dd>90 verificações automáticas dos cálculos de salário, faltas, feriados e horas.</dd></div>
+            <div><dt>Tecnologias</dt><dd>JavaScript, Supabase, PWA instalável, Netlify</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="app lav">
+        <div class="stage">
+          <img class="desk" src="assets/lav.webp" width="1280" height="800" alt="Painel da Gestão de Lavandaria com faturação, despesas e lucro do mês e do ano" loading="lazy">
+          <img class="phone" src="assets/lav-m.webp" width="520" height="1040" alt="O painel da lavandaria no telemóvel" loading="lazy">
+        </div>
+        <div class="copy">
+          <div>
+            <h3>Gestão de Lavandaria</h3>
+            <p>Junta num painel o que cada máquina faturou, o que se gastou em avarias e despesas, e o lucro que sobrou no mês e no ano.</p>
+            <a class="visit" href="https://applavandarias.vercel.app/" target="_blank" rel="noopener">Abrir a Gestão de Lavandaria</a>
+          </div>
+          <dl>
+            <div><dt>O que resolvi</dt><dd>O fecho diário de cada máquina alimenta sozinho os resumos mensais e anuais, já com arranjos e despesas descontados.</dd></div>
+            <div><dt>Segurança</dt><dd>Cada lavandaria só acede aos seus registos, por regras na base de dados.</dd></div>
+            <div><dt>Tecnologias</dt><dd>JavaScript, Supabase, PWA instalável, Vercel</dd></div>
+          </dl>
+        </div>
+      </article>
+
+      <article class="app gui">
+        <div class="stage">
+          <img class="phone" src="assets/gui-m.webp" width="520" height="1040" alt="Ecrã de entrada da LoveGuigui no telemóvel" loading="lazy">
+        </div>
+        <div class="copy">
+          <div>
+            <h3>LoveGuigui</h3>
+            <p>Aplicação de encontros e amizade para guineenses e diáspora, para maiores de 18 anos. As conversas só abrem quando o interesse é dos dois lados.</p>
+            <a class="visit" href="https://loveguigui.vercel.app/" target="_blank" rel="noopener">Abrir a LoveGuigui</a>
+          </div>
+          <dl>
+            <div><dt>O que resolvi</dt><dd>Bloqueios, denúncias e uma área de gestão para as tratar. Cada pessoa pode apagar a conta e os seus dados.</dd></div>
+            <div><dt>Tecnologias</dt><dd>React, TypeScript, Vite, Supabase, Vercel</dd></div>
+          </dl>
+        </div>
+      </article>
+    </section>
+
+    <section class="wrap" aria-labelledby="sites">
+      <div class="head">
+        <h2 id="sites">Sites para negócios locais</h2>
+        <p>Páginas simples, pensadas para o telemóvel, que levam a cliente até à marcação ou ao pedido de orçamento.</p>
+      </div>
+      <ul class="sites">
+        <li>
+          <a href="https://vanya-fonseca.netlify.app/" target="_blank" rel="noopener">
+            <img src="assets/vanya.webp" width="800" height="500" alt="" loading="lazy">
+            <strong>Vanya Fonseca</strong>
+          </a>
+          <p>Pestanas e sobrancelhas. Tem simulador de marcação, galeria de trabalhos e agendamento por WhatsApp.</p>
+        </li>
+        <li>
+          <a href="https://atelie-maria.netlify.app/" target="_blank" rel="noopener">
+            <img src="assets/atelie.webp" width="800" height="500" alt="" loading="lazy">
+            <strong>Atelier Maria</strong>
+          </a>
+          <p>Costura e arranjos. Apresenta os serviços e trabalhos feitos, com pedido de orçamento por WhatsApp.</p>
+        </li>
+        <li>
+          <a href="https://nail-design-unhas-de-gel-acrigel.netlify.app/" target="_blank" rel="noopener">
+            <img src="assets/nail.webp" width="800" height="500" alt="" loading="lazy">
+            <strong>Studio Nail Design</strong>
+          </a>
+          <p>Unhas de gel e acrigel em Queluz. Mostra os serviços e tem um formulário de marcação.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section id="sobre" class="wrap about">
+      <div>
+        <h2>Sobre mim</h2>
+        <p>O meu curso junta duas coisas que me interessam: perceber como uma organização funciona e construir sistemas que ajudem esse trabalho a correr melhor.</p>
+        <p>Ainda não tenho experiência formal em TI. O que trago é prática de construir, publicar, corrigir e melhorar aplicações completas, e vontade de aprender dentro de uma equipa.</p>
+        <p>Começo por perceber quem usa e que decisão precisa de tomar. Entrego primeiro a parte que resolve o problema e depois uso a aplicação como utilizador, para encontrar as falhas.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Formação</dt><dd>Licenciatura em Gestão de Sistemas e Computação, Universidade Atlântica. Último ano, conclusão prevista para 2027.</dd></div>
+        <div><dt>Uso nos projetos</dt><dd>HTML, CSS, JavaScript, Supabase, PostgreSQL, SQL, Git, GitHub, Vercel e Netlify</dd></div>
+        <div><dt>Estou a aprofundar</dt><dd>React, TypeScript, Java, Python, MySQL e redes de computadores</dd></div>
+        <div><dt>Idiomas</dt><dd>Português nativo, inglês em aprendizagem</dd></div>
+        <div><dt>Onde estou</dt><dd>Queluz, com disponibilidade para a zona de Lisboa</dd></div>
+      </dl>
+    </section>
+
+    <section id="contacto" class="contact">
+      <div class="wrap contact-in">
+        <div>
+          <h2>Tem uma vaga de estágio ou júnior em TI?</h2>
+          <p>Escreva-me ou ligue. Explico qualquer um destes projetos em detalhe.</p>
+          <p><a href="assets/CV-Juilson-Pandupe.pdf" download>Descarregar CV</a> (PDF, 0,6 MB)</p>
+        </div>
+        <ul>
+          <li><span>Email</span><a href="mailto:fonsecapandupejuilson@gmail.com?subject=Oportunidade%20profissional">fonsecapandupejuilson@gmail.com</a>
+            <button type="button" id="copiar">Copiar email</button><span class="sr" id="aviso" role="status"></span></li>
+          <li><span>WhatsApp e telefone</span><a href="https://wa.me/351920512890" target="_blank" rel="noopener">+351 920 512 890</a></li>
+          <li><span>GitHub</span><a href="https://github.com/juilsonpandupe-ctrl" target="_blank" rel="noopener">juilsonpandupe-ctrl</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">© 2026 Juilson Fonseca Pandupe</footer>
+
+  <script>
+    (function () {
+      var botao = document.getElementById('copiar'), aviso = document.getElementById('aviso');
+      var email = 'fonsecapandupejuilson@gmail.com', espera;
+      if (!navigator.clipboard) { botao.hidden = true; return; }
+      botao.addEventListener('click', function () {
+        navigator.clipboard.writeText(email).then(function () {
+          botao.textContent = aviso.textContent = 'Email copiado';
+        }, function () {
+          botao.textContent = aviso.textContent = 'Não foi possível copiar';
+        }).then(function () {
+          clearTimeout(espera);
+          espera = setTimeout(function () { botao.textContent = 'Copiar email'; aviso.textContent = ''; }, 3000);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
